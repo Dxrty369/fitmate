@@ -1,0 +1,31 @@
+import type { FoodItem } from '../types';
+
+/** Макроси на 100 г (або 100 мл) продукту. */
+export const FOODS: FoodItem[] = [
+  { id: 'banana', name: 'Банан', kcal100: 89, protein100: 1.1, fat100: 0.3, carbs100: 22.8, defaultGrams: 120 },
+  { id: 'apple', name: 'Яблуко', kcal100: 52, protein100: 0.3, fat100: 0.2, carbs100: 13.8, defaultGrams: 180 },
+  { id: 'orange', name: 'Апельсин', kcal100: 47, protein100: 0.9, fat100: 0.1, carbs100: 11.8, defaultGrams: 180 },
+  { id: 'oats', name: 'Вівсяні пластівці (сухі)', kcal100: 379, protein100: 13, fat100: 6.5, carbs100: 68, defaultGrams: 60 },
+  { id: 'buckwheat', name: 'Гречка (варена)', kcal100: 110, protein100: 4, fat100: 1.1, carbs100: 21, defaultGrams: 200 },
+  { id: 'rice', name: 'Рис білий (варений)', kcal100: 130, protein100: 2.7, fat100: 0.3, carbs100: 28, defaultGrams: 200 },
+  { id: 'pasta', name: 'Макарони (варені)', kcal100: 131, protein100: 5, fat100: 1.1, carbs100: 25, defaultGrams: 200 },
+  { id: 'potato', name: 'Картопля (варена)', kcal100: 87, protein100: 1.9, fat100: 0.1, carbs100: 20, defaultGrams: 200 },
+  { id: 'chicken', name: 'Куряча грудка (готова)', kcal100: 165, protein100: 31, fat100: 3.6, carbs100: 0, defaultGrams: 150 },
+  { id: 'beef', name: 'Яловичина (готова)', kcal100: 250, protein100: 26, fat100: 15, carbs100: 0, defaultGrams: 150 },
+  { id: 'salmon', name: 'Лосось', kcal100: 208, protein100: 20, fat100: 13, carbs100: 0, defaultGrams: 140 },
+  { id: 'egg', name: 'Яйце куряче (1 шт ≈ 60 г)', kcal100: 155, protein100: 13, fat100: 11, carbs100: 1.1, defaultGrams: 60 },
+  { id: 'cottage', name: 'Сир кисломолочний 5%', kcal100: 121, protein100: 17, fat100: 5, carbs100: 1.8, defaultGrams: 150 },
+  { id: 'greek_yogurt', name: 'Йогурт грецький', kcal100: 97, protein100: 9, fat100: 5, carbs100: 3.6, defaultGrams: 170 },
+  { id: 'milk', name: 'Молоко 2.5%', kcal100: 52, protein100: 2.8, fat100: 2.5, carbs100: 4.7, defaultGrams: 250 },
+  { id: 'bread', name: 'Хліб цільнозерновий', kcal100: 247, protein100: 13, fat100: 3.4, carbs100: 41, defaultGrams: 35 },
+  { id: 'cheese', name: 'Сир твердий', kcal100: 402, protein100: 25, fat100: 33, carbs100: 1.3, defaultGrams: 30 },
+  { id: 'avocado', name: 'Авокадо', kcal100: 160, protein100: 2, fat100: 14.7, carbs100: 8.5, defaultGrams: 100 },
+  { id: 'almonds', name: 'Мигдаль', kcal100: 579, protein100: 21, fat100: 50, carbs100: 22, defaultGrams: 30 },
+  { id: 'olive_oil', name: 'Оливкова олія', kcal100: 884, protein100: 0, fat100: 100, carbs100: 0, defaultGrams: 10 },
+  { id: 'honey', name: 'Мед', kcal100: 304, protein100: 0.3, fat100: 0, carbs100: 82, defaultGrams: 20 },
+  { id: 'whey', name: 'Протеїновий коктейль (суміш)', kcal100: 380, protein100: 75, fat100: 5, carbs100: 8, defaultGrams: 30 },
+  { id: 'protein_bar', name: 'Протеїновий батончик', kcal100: 350, protein100: 30, fat100: 10, carbs100: 35, defaultGrams: 60 },
+  { id: 'cucumber', name: 'Огірок', kcal100: 15, protein100: 0.7, fat100: 0.1, carbs100: 3.6, defaultGrams: 100 },
+  { id: 'tomato', name: 'Помідор', kcal100: 18, protein100: 0.9, fat100: 0.2, carbs100: 3.9, defaultGrams: 100 },
+  { id: 'coffee_milk', name: 'Кава з молоком', kcal100: 40, protein100: 2, fat100: 1.5, carbs100: 4.5, defaultGrams: 200 },
+];

@@ -1,0 +1,13 @@
+3D muscle model: full-body-male-mobile.glb
+Source: https://github.com/slfresh/fitmitwith-anatomy-atlas
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+Credits (as requested by the licensors):
+- "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0" — https://github.com/Z-Anatomy/Models-of-human-anatomy
+- "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan"
+- "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International" — https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+- Mobile-optimized adaptation published by slfresh (Fit Mit With anatomy atlas) under CC BY-SA 4.0.
+
+Changes made in FitMate: the model is displayed as-is; colors of individual muscle
+meshes are changed at runtime to highlight the muscles targeted by an exercise.
+No geometry was modified. The model remains available under CC BY-SA 4.0.

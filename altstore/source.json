@@ -1,0 +1,33 @@
+{
+  "name": "FitMate",
+  "identifier": "com.fitmate.altstore.source",
+  "subtitle": "Тренування, харчування та прогрес",
+  "description": "FitMate — мобільний трекер тренувань і харчування з офлайн-збереженням даних.",
+  "iconURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
+  "tintColor": "#C8F542",
+  "featuredApps": ["com.fitmate.app"],
+  "apps": [
+    {
+      "name": "FitMate",
+      "bundleIdentifier": "com.fitmate.app",
+      "developerName": "dxrty",
+      "subtitle": "Тренування, харчування та прогрес",
+      "localizedDescription": "Тренування, щоденник харчування, сканер штрихкодів, плани та прогрес. Дані зберігаються локально на пристрої.",
+      "iconURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
+      "tintColor": "#C8F542",
+      "category": "health",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/OWNER/REPO/releases/download/ios-v1.0.0/FitMate.ipa",
+          "size": 16543028,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

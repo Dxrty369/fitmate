@@ -1,0 +1,78 @@
+import type { WorkoutPlan } from '../types';
+
+export const WORKOUT_PLANS: WorkoutPlan[] = [
+  {
+    id: 'fullbody-start',
+    title: 'Full Body Старт',
+    level: 'Початківець',
+    daysPerWeek: 3,
+    focus: 'Все тіло',
+    color: 'lime',
+    exercises: [
+      { exerciseId: 'squat', sets: 3, reps: '10' },
+      { exerciseId: 'pushup', sets: 3, reps: '10' },
+      { exerciseId: 'row', sets: 3, reps: '10' },
+      { exerciseId: 'plank', sets: 3, reps: '30' },
+    ],
+  },
+  {
+    id: 'push-day',
+    title: 'Push · Груди, плечі, трицепс',
+    level: 'Середній',
+    daysPerWeek: 2,
+    focus: 'Верх тіла',
+    color: 'orange',
+    exercises: [
+      { exerciseId: 'bench', sets: 4, reps: '8' },
+      { exerciseId: 'ohp', sets: 3, reps: '10' },
+      { exerciseId: 'incline', sets: 3, reps: '10' },
+      { exerciseId: 'lateral', sets: 3, reps: '15' },
+      { exerciseId: 'triceps', sets: 3, reps: '12' },
+    ],
+  },
+  {
+    id: 'pull-day',
+    title: 'Pull · Спина та біцепс',
+    level: 'Середній',
+    daysPerWeek: 2,
+    focus: 'Верх тіла',
+    color: 'blue',
+    exercises: [
+      { exerciseId: 'pullup', sets: 4, reps: '8' },
+      { exerciseId: 'row', sets: 4, reps: '10' },
+      { exerciseId: 'latpull', sets: 3, reps: '12' },
+      { exerciseId: 'facepull', sets: 3, reps: '15' },
+      { exerciseId: 'biceps', sets: 3, reps: '12' },
+    ],
+  },
+  {
+    id: 'leg-day',
+    title: 'Leg Day · Ноги та прес',
+    level: 'Середній',
+    daysPerWeek: 2,
+    focus: 'Низ тіла',
+    color: 'purple',
+    exercises: [
+      { exerciseId: 'squat', sets: 4, reps: '8' },
+      { exerciseId: 'rdl', sets: 3, reps: '10' },
+      { exerciseId: 'legpress', sets: 3, reps: '12' },
+      { exerciseId: 'calfraises', sets: 4, reps: '15' },
+      { exerciseId: 'legraise', sets: 3, reps: '12' },
+    ],
+  },
+  {
+    id: 'home-body',
+    title: 'Домашнє тіло',
+    level: 'Початківець',
+    daysPerWeek: 3,
+    focus: 'Без обладнання',
+    color: 'lime',
+    exercises: [
+      { exerciseId: 'pushup', sets: 3, reps: '12' },
+      { exerciseId: 'lunges', sets: 3, reps: '12' },
+      { exerciseId: 'glutebridge', sets: 3, reps: '15' },
+      { exerciseId: 'superman', sets: 3, reps: '12' },
+      { exerciseId: 'plank', sets: 3, reps: '40' },
+    ],
+  },
+];
