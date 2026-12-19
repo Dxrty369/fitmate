@@ -18,6 +18,15 @@
       "iconURL": "https://raw.githubusercontent.com/Dxrty369/fitmate/main/assets/icon.png",
       "tintColor": "#C8F542",
       "category": "health",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "FitMate використовує камеру для сканування штрихкодів продуктів.",
+          "NSHealthShareUsageDescription": "FitMate читає вагу та дані тренувань, щоб синхронізувати ваш прогрес.",
+          "NSHealthUpdateUsageDescription": "FitMate записує ваші тренування та вагу в Apple Health.",
+          "NSMicrophoneUsageDescription": "Allow FitMate to access your microphone"
+        }
+      },
       "versions": [
         {
           "version": "1.0.0",
