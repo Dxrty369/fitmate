@@ -66,11 +66,16 @@ npx eas-cli@latest submit --platform android --profile production
 
 ### iOS (AltStore, без App Store)
 
-iOS-версія розповсюджується як **непідписаний IPA**, який AltStore підписує Apple ID користувача:
+iOS-версія розповсюджується як **непідписаний IPA**, який AltStore підписує Apple ID користувача.
 
-1. Збери IPA через GitHub Actions: `.github/workflows/ios-ipa.yml` (запуск вручну або тег `ios-v*`). Workflow робить `expo prebuild`, `pod install` і `xcodebuild` з `CODE_SIGNING_ALLOWED=NO` — жодних Apple-credentials не потрібно.
-2. Встанови IPA через **AltStore Classic** (AltServer на компʼютері + Apple ID) або **AltStore PAL** (ЄС; потрібна нотаризація Apple і платний акаунт).
-3. Для автооновлень заповни `altstore/source.json` (заміни `OWNER/REPO`, версію, дату й розмір IPA) і виклади його за публічним URL — користувачі додадуть його як source в AltStore.
+- Репозиторій: [Dxrty369/fitmate](https://github.com/Dxrty369/fitmate)
+- Релізи з IPA: [releases](https://github.com/Dxrty369/fitmate/releases)
+- **AltStore source**: `https://raw.githubusercontent.com/Dxrty369/fitmate/main/altstore/source.json` (AltStore → Sources → + → вставити URL)
+
+Оновлення: новий реліз (`ios-vX.Y.Z` + IPA) і оновлений `altstore/source.json` → AltStore покаже оновлення в два кліки.
+
+1. IPA збирається локально (`expo prebuild` → `pod install` → `xcodebuild CODE_SIGNING_ALLOWED=NO` → `zip` у `Payload/`) або через GitHub Actions: `.github/workflows/ios-ipa.yml` (ручний запуск; Apple-credentials не потрібні).
+2. Встановлення через **AltStore Classic** (AltServer на компʼютері + Apple ID) або **AltStore PAL** (ЄС; потрібна нотаризація Apple і платний акаунт).
 
 Застосунок перепідписується кожні 7 днів безкоштовним Apple ID (з платним акаунтом — до року). HealthKit із безкоштовним підписом недоступний; решта функцій працює.
 

@@ -2,19 +2,20 @@
   "name": "FitMate",
   "identifier": "com.fitmate.altstore.source",
   "subtitle": "Тренування, харчування та прогрес",
-  "description": "FitMate — мобільний трекер тренувань і харчування з офлайн-збереженням даних.",
-  "iconURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
-  "headerURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
+  "description": "FitMate - мобільний трекер тренувань і харчування з офлайн-збереженням даних.",
+  "iconURL": "https://raw.githubusercontent.com/Dxrty369/fitmate/main/assets/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/Dxrty369/fitmate/main/assets/icon.png",
+  "website": "https://github.com/Dxrty369/fitmate",
   "tintColor": "#C8F542",
   "featuredApps": ["com.fitmate.app"],
   "apps": [
     {
       "name": "FitMate",
       "bundleIdentifier": "com.fitmate.app",
-      "developerName": "dxrty",
+      "developerName": "Dxrty",
       "subtitle": "Тренування, харчування та прогрес",
       "localizedDescription": "Тренування, щоденник харчування, сканер штрихкодів, плани та прогрес. Дані зберігаються локально на пристрої.",
-      "iconURL": "https://raw.githubusercontent.com/OWNER/REPO/main/assets/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/Dxrty369/fitmate/main/assets/icon.png",
       "tintColor": "#C8F542",
       "category": "health",
       "versions": [
@@ -22,12 +23,21 @@
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-19",
-          "downloadURL": "https://github.com/OWNER/REPO/releases/download/ios-v1.0.0/FitMate.ipa",
+          "downloadURL": "https://github.com/Dxrty369/fitmate/releases/download/ios-v1.0.0/FitMate.ipa",
           "size": 16543028,
           "minOSVersion": "16.0"
         }
       ]
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "FitMate 1.0.0",
+      "identifier": "release-1.0.0",
+      "caption": "Перший iOS-реліз: тренування, харчування, сканер штрихкодів.",
+      "date": "2026-12-19",
+      "tintColor": "#C8F542",
+      "url": "https://github.com/Dxrty369/fitmate/releases/tag/ios-v1.0.0"
+    }
+  ]
 }
