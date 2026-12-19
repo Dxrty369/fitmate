@@ -31,11 +31,11 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1",
+          "version": "1.1.0",
+          "buildVersion": "3",
           "date": "2026-12-19",
-          "downloadURL": "https://github.com/Dxrty369/fitmate/releases/download/ios-v1.0.0/FitMate.ipa",
-          "size": 16543028,
+          "downloadURL": "https://github.com/Dxrty369/fitmate/releases/download/ios-v1.1.0/FitMate.ipa",
+          "size": 16543446,
           "minOSVersion": "16.0"
         }
       ]
@@ -43,12 +43,12 @@
   ],
   "news": [
     {
-      "title": "FitMate 1.0.0",
-      "identifier": "release-1.0.0",
+      "title": "FitMate 1.1.0",
+      "identifier": "release-1.1.0",
       "caption": "Нове оновлення FitMate",
       "date": "2026-12-19",
       "tintColor": "#C8F542",
-      "url": "https://github.com/Dxrty369/fitmate/releases/tag/ios-v1.0.0"
+      "url": "https://github.com/Dxrty369/fitmate/releases/tag/ios-v1.1.0"
     }
   ]
 }
