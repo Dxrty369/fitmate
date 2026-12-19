@@ -16,7 +16,7 @@ jobs:
     # Xcode 27: expo-modules-jsi не компілюється під Xcode 26.x (Swift concurrency error)
     runs-on: xcode-27
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -24,7 +24,7 @@ jobs:
         with:
           xcode-version: latest-stable
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -62,7 +62,7 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/FitMate.app Payload/
           zip -r FitMate.ipa Payload
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: FitMate-ipa
           path: FitMate.ipa
@@ -90,7 +90,7 @@ jobs:
 
       - name: Create GitHub release
         if: inputs.version != ''
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ios-v${{ steps.ipa.outputs.version }}
           name: FitMate ${{ steps.ipa.outputs.version }} (iOS)
