@@ -13,7 +13,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-15
+    # Xcode 27: expo-modules-jsi не компілюється під Xcode 26.x (Swift concurrency error)
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
         with:
