@@ -1,13 +1,23 @@
-name: iOS IPA (unsigned, AltStore)
+name: iOS IPA
 
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Версія релізу (напр. 1.1.0). Порожньо = лише зібрати IPA.'
+        required: false
+        type: string
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: maxim-lobanov/setup-xcode@v1
         with:
@@ -20,6 +30,10 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Bump version
+        if: inputs.version != ''
+        run: node scripts/bump-version.mjs "${{ inputs.version }}" "${{ github.run_number }}"
 
       - name: Prebuild iOS project
         run: npx expo prebuild --platform ios --no-install
@@ -51,3 +65,33 @@ jobs:
         with:
           name: FitMate-ipa
           path: FitMate.ipa
+
+      - name: Read IPA version
+        if: inputs.version != ''
+        id: ipa
+        run: |
+          APP=build/Build/Products/Release-iphoneos/FitMate.app
+          echo "version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" >> "$GITHUB_OUTPUT"
+          echo "build=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" >> "$GITHUB_OUTPUT"
+
+      - name: Update AltStore source
+        if: inputs.version != ''
+        run: node scripts/update-altstore-source.mjs "${{ steps.ipa.outputs.version }}" "${{ steps.ipa.outputs.build }}" "${{ github.repository }}"
+
+      - name: Commit version and source
+        if: inputs.version != ''
+        run: |
+          git config user.name "fitmate-bot"
+          git config user.email "fitmate-bot@users.noreply.github.com"
+          git add app.json altstore/source.json
+          git commit -m "release: iOS ${{ steps.ipa.outputs.version }}" || echo "nothing to commit"
+          git push origin HEAD:main
+
+      - name: Create GitHub release
+        if: inputs.version != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ios-v${{ steps.ipa.outputs.version }}
+          name: FitMate ${{ steps.ipa.outputs.version }} (iOS)
+          files: FitMate.ipa
+          generate_release_notes: true

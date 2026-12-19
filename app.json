@@ -13,7 +13,8 @@
       "bundleIdentifier": "com.fitmate.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
-      }
+      },
+      "buildNumber": "1"
     },
     "android": {
       "package": "com.fitmate.app",

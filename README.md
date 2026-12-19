@@ -74,7 +74,14 @@ iOS-версія розповсюджується як **непідписани�
 
 Оновлення: новий реліз (`ios-vX.Y.Z` + IPA) і оновлений `altstore/source.json` → AltStore покаже оновлення в два кліки.
 
-1. IPA збирається локально (`expo prebuild` → `pod install` → `xcodebuild CODE_SIGNING_ALLOWED=NO` → `zip` у `Payload/`) або через GitHub Actions: `.github/workflows/ios-ipa.yml` (ручний запуск; Apple-credentials не потрібні).
+Автоматизований реліз: GitHub Actions → **iOS IPA** → Run workflow → вказати версію (напр. `1.1.0`). Workflow сам:
+
+1. піднімає версію в `app.json` (build number = номер запуску),
+2. збирає непідписаний IPA (`expo prebuild` → `pod install` → `xcodebuild`),
+3. оновлює `altstore/source.json` (`scripts/update-altstore-source.mjs`),
+4. комітить зміни й створює реліз `ios-vX.Y.Z` з IPA.
+
+Без вказаної версії той самий workflow лише збирає IPA в артефакти (Apple-credentials не потрібні ніколи).
 2. Встановлення через **AltStore Classic** (AltServer на компʼютері + Apple ID) або **AltStore PAL** (ЄС; потрібна нотаризація Apple і платний акаунт).
 
 Застосунок перепідписується кожні 7 днів безкоштовним Apple ID (з платним акаунтом — до року). HealthKit із безкоштовним підписом недоступний; решта функцій працює.

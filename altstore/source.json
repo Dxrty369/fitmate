@@ -7,7 +7,9 @@
   "headerURL": "https://raw.githubusercontent.com/Dxrty369/fitmate/main/assets/icon.png",
   "website": "https://github.com/Dxrty369/fitmate",
   "tintColor": "#C8F542",
-  "featuredApps": ["com.fitmate.app"],
+  "featuredApps": [
+    "com.fitmate.app"
+  ],
   "apps": [
     {
       "name": "FitMate",
@@ -43,7 +45,7 @@
     {
       "title": "FitMate 1.0.0",
       "identifier": "release-1.0.0",
-      "caption": "Перший iOS-реліз: тренування, харчування, сканер штрихкодів.",
+      "caption": "Нове оновлення FitMate",
       "date": "2026-12-19",
       "tintColor": "#C8F542",
       "url": "https://github.com/Dxrty369/fitmate/releases/tag/ios-v1.0.0"
